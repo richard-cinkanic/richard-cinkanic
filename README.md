@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Richard 👋
 
-<!--
-**richard-cinkanic/richard-cinkanic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Artificial Intelligence student at Johannes Kepler University Linz.
 
-Here are some ideas to get you started:
+## Interests
+- Machine Learning
+- Deep Learning
+- Data Science
+- Optimization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### QSAR Challenge
+Machine learning models for molecular property prediction and classification.
+
+### LSTM Molecule Generation
+Deep learning model for generating molecular structures using SMILES representations.
+
+## Technologies
+Python • PyTorch • Scikit-Learn • Pandas • NumPy • Git
+
+## Education
+BSc Artificial Intelligence
+Johannes Kepler University Linz
+
+## Contact
+- LinkedIn: www.linkedin.com/in/richard-cinkanic
+- Email: richard.cinkanic@gmail.com
