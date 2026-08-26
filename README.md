@@ -1,28 +1,47 @@
-# Hi, I'm Richard 👋
+# Hi, I'm Richard
 
-Artificial Intelligence student at Johannes Kepler University Linz.
+I am a BSc Artificial Intelligence student at Johannes Kepler University Linz. I enjoy building machine learning systems and turning them into practical, usable applications.
 
-## Interests
-- Machine Learning
-- Deep Learning
-- Data Science
-- Optimization
+My main interests are deep learning, scientific machine learning, information retrieval, optimization, and full-stack AI development.
 
-## Featured Projects
+## Selected Projects
 
-### QSAR Challenge
-Machine learning models for molecular property prediction and classification.
+### [SmartMenuAI](https://github.com/richard-cinkanic/smart-menu)
 
-### LSTM Molecule Generation
-Deep learning model for generating molecular structures using SMILES representations.
+A full-stack restaurant ordering platform with React, Express, PostgreSQL, authentication, QR payments, and real-time order tracking.
 
-## Technologies
-Python • PyTorch • Scikit-Learn • Pandas • NumPy • Git
+[Live demo](https://smart-menu-red-ten.vercel.app)
+
+### [Retrosynthesis Transformer](https://github.com/richard-cinkanic/retrosynthesis-transformer)
+
+A PyTorch encoder-decoder Transformer that predicts reactant SMILES from product molecules. The project includes custom SMILES tokenization, beam search, RDKit evaluation, and a hybrid lookup strategy.
+
+**Public leaderboard top-1 accuracy:** 0.163
+
+### [Selene Multimedia Retrieval](https://github.com/richard-cinkanic/selene-multimedia-retrieval)
+
+A university team project for multimodal music similarity search. My contribution covered the FastAPI backend, unimodal and multimodal retrieval algorithms, feature fusion, and evaluation metrics.
+
+### [QSAR Toxicity Prediction](https://github.com/richard-cinkanic/qsar-toxicity-prediction)
+
+Molecular activity prediction using RDKit fingerprints and an ensemble of Extra Trees, logistic regression, and gradient boosting models.
+
+**Public leaderboard AUC:** 0.757
+
+## Technical Skills
+
+**Machine Learning:** PyTorch, scikit-learn, RDKit, model evaluation, feature engineering  
+**Data:** Python, pandas, NumPy, PostgreSQL  
+**Backend:** FastAPI, Express.js, REST APIs  
+**Frontend:** React, Angular, TypeScript  
+**Tools:** Git, Docker, GitHub, Linux
 
 ## Education
-BSc Artificial Intelligence
+
+**BSc Artificial Intelligence**  
 Johannes Kepler University Linz
 
 ## Contact
-- LinkedIn: www.linkedin.com/in/richard-cinkanic
-- Email: richard.cinkanic@gmail.com
+
+- [LinkedIn](https://www.linkedin.com/in/richard-cinkanic)
+- [Email](mailto:richard.cinkanic@gmail.com)
