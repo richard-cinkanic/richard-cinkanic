@@ -25,7 +25,7 @@
 
 ## About Me
 
-I am a BSc Artificial Intelligence student at Johannes Kepler University Linz. My work combines deep learning and scientific machine learning with practical software engineering—from neural networks and information-retrieval systems to APIs and full-stack applications.
+I am a BSc Artificial Intelligence student at Johannes Kepler University Linz. My work combines deep learning and scientific machine learning with practical software engineering, from neural networks and information-retrieval systems to APIs and full-stack applications.
 
 I am particularly interested in machine learning engineering, scientific AI, information retrieval, optimization, and building reliable AI-powered products.
 
